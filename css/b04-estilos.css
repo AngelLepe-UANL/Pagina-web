@@ -1,0 +1,42 @@
+body {
+    background-color: #fafafa;
+}
+
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 15px;
+    background-color :#c4c1e0;
+    width: max-content;
+    margin: auto;
+}
+
+#zonaencabezado {
+    background-color :#ffe9e3;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 15px;
+    margin: auto;
+    
+}
+
+#zonaimagenes{
+    background-color: #c4c1e0;
+    text-align: center;
+    padding: 15px;
+}
+
+#zonacuerpo {
+    background-color :#ffe9e3;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 15px;
+    text-align: center;
+}
+
+#zonafinal {
+    color: white;
+    background-color: #7c73e6;
+    padding: 10px;
+    text-align: center;
+}
+
